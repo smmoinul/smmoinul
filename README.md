@@ -26,7 +26,8 @@
 class SMoinulIslam:
     def __init__(self):
         self.name        = "S M Moinul Islam"
-        self.title       = "Network & Systems Infrastructure Administrator | Enterprise IT | Disaster Recovery & Cloud | ERP Specialist | DevOps | Team Leader"
+        self.title       = "Network & Systems Infrastructure Administrator | Enterprise IT |
+                            Disaster Recovery & Cloud | ERP Specialist | DevOps | Team Leader"
         self.location    = "Dhaka, Bangladesh"
         self.company     = "Maxim Label & Packaging"
         self.experience  = "8+ years"
