@@ -26,9 +26,9 @@
 class SMoinulIslam:
     def __init__(self):
         self.name        = "S M Moinul Islam"
-        self.title       = "IT Infrastructure & ERP Specialist | AI Developer | Team Leader"
+        self.title       = "Network & Systems Infrastructure Administrator | Enterprise IT | Disaster Recovery & Cloud | ERP Specialist | DevOps | Team Leader"
         self.location    = "Dhaka, Bangladesh"
-        self.company     = "NAMSS Motors Limited"
+        self.company     = "Maxim Label & Packaging"
         self.experience  = "8+ years"
         self.education   = "B.Sc. in CSE — NUBTE, Khulna (CGPA: 3.56/4.00)"
 
@@ -44,7 +44,7 @@ class SMoinulIslam:
 
     def awards(self):
         return [
-            "🏆 Best IT Service Delivery Award — Future IT Park (2024)",
+            "🏆 Best IT Service Delivery Award — NAMSS Motors Limited (2024)",
             "🏆 Outstanding Performance Award — MIS Project, DGHS (2022)",
             "🏆 COVID-19 Warrior Award — 250 Bedded General Hospital (2021)",
             "🏆 Best Team & Team Leader — Bangladesh Election Commission (2019)",
@@ -57,10 +57,10 @@ class SMoinulIslam:
 
 | Period | Role | Organization |
 |--------|------|-------------|
-| Dec 2025 – Present | **Executive – ERP & IT** | NAMSS Motors Limited, Dhaka |
-| Nov 2022 – Dec 2025 | **Technology Officer** | Future IT Park, Khulna |
-| Mar 2020 – Oct 2022 | **System Support Engineer** | 250 Bedded General Hospital (DGHS/MIS) |
-| May 2019 – Oct 2019 | **Team Leader** | Bangladesh Election Commission (NID Wing) |
+| Dec 2025 – Present | **Information Technology Specialist** | Maxim Label & Packaging (BD) Pvt. Limited, Dhaka |
+| Nov 2022 – Dec 2025 | **IT Infrastructure Engineer** | NAMSS Motors Limited, Dhaka |
+| Mar 2020 – Oct 2022 | **System & Network Operations Engineer** | Govt. 250 Bedded General Hospital, Khulna (DGHS/MIS) |
+| May 2019 – Oct 2019 | **Team Leader - Field Operations & Data Systems ** | Bangladesh Election Commission (NID Wing) |
 | Aug 2016 – Jun 2018 | **Manager – Sales & IT** | Computer Park, Khulna |
 
 > 💡 Consistently reduced IT costs by **20–30%** across every organization through strategic infrastructure planning.
@@ -129,7 +129,7 @@ class SMoinulIslam:
 ---
 
 ### 📞 IVR System on Grandstream IP PBX *(Enterprise)*
-> NAMSS Motors Limited | 2026
+> NAMSS Motors Limited | 2025
 - Automated call routing for internal and customer communications
 - Zero additional hardware cost — optimized existing infrastructure
 - `Grandstream IP PBX` `IVR` `IP Telephony` `Call Routing`
@@ -182,7 +182,7 @@ class SMoinulIslam:
 
 | Year | Award | Organization |
 |------|-------|-------------|
-| 🥇 2024 | **Best IT Service Delivery Award** | Future IT Park |
+| 🥇 2024 | **Best IT Service Delivery Award** | NAMSS Motors Limited |
 | 🥇 2022 | **Outstanding Performance Award** | MIS Project, DGHS (Govt.) |
 | 🥇 2021 | **COVID-19 Warrior Award** | 250 Bedded General Hospital, Khulna |
 | 🥇 2019 | **Best Team & Best Team Leader** | Bangladesh Election Commission, NID Wing |
